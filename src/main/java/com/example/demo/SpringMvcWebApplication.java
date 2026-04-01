@@ -1,0 +1,11 @@
+package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication(scanBasePackages = {"com.example.demo", "com.klu"})
+public class SpringMvcWebApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(SpringMvcWebApplication.class, args);
+    }
+}
